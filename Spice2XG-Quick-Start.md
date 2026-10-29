@@ -1,5 +1,7 @@
 # XG1 / XG1CN Quick Start
 
+## P.S. The game will crash when no service url is provided. `-url 127.0.0.1` or whatever else is accepted.
+
 spice2xg runs GuitarFreaks & DrumMania XG (Japan) and 吉他高手 & 狂热鼓手 XG (China) using the original game DLLs and data.
 
 ## Install
