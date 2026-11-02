@@ -83,7 +83,7 @@ Without an AVS override, assets are read from the parent of the binary folder an
 
 ## Troubleshooting
 
-- **No video:** check the local 32-bit `CLVSD.ax` and the `gdxg-codec` messages in `log.txt`.
+- **No video:** check the local 32-bit `CLVSD.ax` and the `gdxg-codec` messages in `log.txt`.And the [registry file](https://github.com/JamesLewisLiu/spice2xg/wiki/CLVSD.reg) if is not imported
 - **Missing data:** check the parent directory layout or your AVS root device.
 - **Japanese texture corruption:** use a current build containing the XG1 texture compatibility fix.
 - **Memory errors:** confirm that you installed the LAA launcher. More address space helps, but does not guarantee that every memory-related crash is resolved.
