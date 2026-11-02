@@ -1,3 +1,5 @@
+Save below content as a txt, rename it to CLVSD.reg.Then import it to system registry by double-clicking it.
+```
 Windows Registry Editor Version 5.00
 
 [HKEY_LOCAL_MACHINE\SOFTWARE\Cyberlink\Common\CLVSD]
@@ -15,3 +17,5 @@ Windows Registry Editor Version 5.00
 "EnableDXVA"=dword:00000000
 "UIUseHVA"=dword:00000000
 "TwinviewDXVA"=dword:00000000
+
+```
